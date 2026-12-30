@@ -1,0 +1,32 @@
+{
+  "kind": "lowpass",
+  "r_ohm": 1000.0,
+  "c_farad": 1e-06,
+  "cutoff_hz": 159.15494309189535,
+  "gain": 1.0,
+  "cutoff_corner_hz": [
+    137.79648752545052,
+    186.14613227122263
+  ],
+  "gain_corner": [
+    1.0,
+    1.0
+  ],
+  "response": [
+    {
+      "frequency_hz": 10.0,
+      "magnitude": 0.998031904503645,
+      "phase_deg": -3.5952737798681746
+    },
+    {
+      "frequency_hz": 159.154943,
+      "magnitude": 0.7071067813906876,
+      "phase_deg": -44.999999983458835
+    },
+    {
+      "frequency_hz": 1000.0,
+      "magnitude": 0.15717672547758985,
+      "phase_deg": -80.95693892096232
+    }
+  ]
+}
